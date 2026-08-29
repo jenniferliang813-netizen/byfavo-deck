@@ -1,8 +1,8 @@
-# Remimazolam (Byfavo)：機制 · 應用 · 實證
+# Byfavo (Remimazolam) 麻醉臨床重點
 
-麻醉科醫師教學簡報，20 頁。內容涵蓋 soft drug 分子設計、GABA-A 受體機制、
-CES1 器官獨立代謝與 CSHT、程序鎮靜與全身麻醉劑量、以及關鍵 RCT／統合分析
-與 processed EEG 監測文獻。
+麻醉科臨床教學簡報，20 頁。涵蓋藥理機制與藥動學、三藥比較、配製 SOP、
+程序鎮靜與全身麻醉劑量、特殊族群減量、Flumazenil 拮抗、禁忌症與不良反應，
+以及實際臨床案例與床邊經驗法則。
 
 線上閱讀：https://jenniferliang813-netizen.github.io/byfavo-deck/
 
